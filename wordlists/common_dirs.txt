@@ -1,0 +1,17 @@
+admin
+login
+api
+config
+backup
+images
+css
+js
+robots.txt
+sitemap.xml
+.git/config
+.env
+secret
+test
+uploads
+dev
+staging
